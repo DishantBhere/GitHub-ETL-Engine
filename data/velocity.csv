@@ -2,10 +2,10 @@ name,stars_per_hour,stars,age_days,language
 Leonida,439.82,32616,3.1,Python
 Leonida,383.29,26981,2.9,Python
 larp,157.6,5007,1.3,HLSL
-all-uncensored-ai,152.84,1759,0.5,Python
-iDroid,136.11,5315,1.6,C++
-larp,114.65,15681,5.7,HLSL
+all-uncensored-ai,144.93,5126,1.5,Python
+iDroid,132.54,8338,2.6,C++
 forma,107.61,11660,4.5,Rust
-quant-trading-math,102.24,3055,1.2,Python
-sculta,87.24,17604,8.4,Rust
+larp,100.55,16153,6.7,HLSL
+sculta,82.3,18570,9.4,Rust
 VIctory-NVIDIA,82.2,11420,5.8,Rust
+VIctory,77.71,14666,7.9,Rust
